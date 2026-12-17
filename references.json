@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "updated": "2026-12-17",
+  "note": "Reference block of the passage plan (F_07/06_A): Sailing Directions, ALRS, ATT, ALL, NAVTEX and VHF, by port. Only what is written here is filled in. A port or a field that is not here stays empty and the program says so.",
+  "sources": {
+    "signed-plans": {
+      "what": "The company's own signed passage plans Damietta (EG DAM) - Piraeus (GR PIR), 13/12/2026 and 15/12/2026, WK 50/2026. The values for those two ports and for the Mediterranean area are taken from them.",
+      "url": "",
+      "checked": "2026-12-17"
+    },
+    "ukho-sd": {
+      "what": "Admiralty Sailing Directions, current editions: NP 48 Mediterranean Pilot Vol 4 (Aegean and approaches), NP 49 Mediterranean Pilot Vol 5 (Libya, Egypt, Israel, Lebanon, Syria, south coasts of the Greek islands Kriti to Rodos, Turkey with Cyprus).",
+      "url": "https://assets.admiralty.co.uk/public/2021-10/Current%20SD%20status.pdf",
+      "checked": "2026-12-17"
+    },
+    "admiralty-adp": {
+      "what": "Admiralty Digital Publications: ADRS 2 (positional and timekeeping references), ADRS 6 (pilot, VTS and port service locations), ADLL (Digital List of Lights). Admiralty TotalTide areas 1-4 cover Europe, northern waters and the Mediterranean.",
+      "url": "https://www.admiralty.co.uk/publications/admiralty-digital-publications",
+      "checked": "2026-12-17"
+    },
+    "navtex-iii": {
+      "what": "NAVTEX NAVAREA III station letters and positions (518 kHz): N Alexandria, M Cyprus, P Haifa, H Iraklio, L Limnos, and the other stations of the area.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Navtex_stations",
+      "checked": "2026-12-17"
+    },
+    "hcg-vts": {
+      "what": "Hellenic Coast Guard: Piraeus VTS, VHF 13, 14 and 15.",
+      "url": "https://www.hcg.gr/el/epikoinwnia/kentra-diaxeirishs-8alassias-kykloforias-vts/",
+      "checked": "2026-12-17"
+    },
+    "eg-mts": {
+      "what": "Egyptian Ministry of Transport, Alexandria port: VHF 10, 11, 13, 14, 67, channel 16 for international calls from vessels.",
+      "url": "https://www.mts.gov.eg/en/port/%D9%85%D9%8A%D9%86%D8%A7%D8%A1-%D8%A7%D9%84%D8%A3%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9/",
+      "checked": "2026-12-17"
+    },
+    "damietta-port": {
+      "what": "Damietta port: port control VHF 16, working channel 14, pilotage compulsory.",
+      "url": "https://myseatime.app/ports/egdam",
+      "checked": "2026-12-17"
+    }
+  },
+  "regions": {
+    "med": {
+      "name": "Mediterranean",
+      "alrs": "ADRS2 Area 1 / ADRS6 Area 4",
+      "att": "Areas 1-4",
+      "all_pubs": "ADLL Area 4",
+      "ocean_passage": "",
+      "navtex_area": "NAV AREA III",
+      "navtex_freq": "518 KHZ",
+      "source": "signed-plans"
+    }
+  },
+  "navtex_stations": {
+    "A": "Novorossiysk",
+    "B": "Algiers",
+    "C": "Odessa",
+    "D": "Istanbul",
+    "E": "Samsun",
+    "F": "Antalya",
+    "H": "Iraklio",
+    "I": "Izmir",
+    "J": "Varna",
+    "K": "Kerkyra",
+    "L": "Limnos",
+    "M": "Cyprus",
+    "N": "Alexandria",
+    "O": "Malta",
+    "P": "Haifa",
+    "Q": "Split",
+    "R": "La Maddalena",
+    "T": "Kelibia",
+    "U": "Mondolfo",
+    "V": "Sellia Marina",
+    "W": "Cross La Garde",
+    "X": "Cabo de la Nao"
+  },
+  "ports": [
+    {
+      "locode": "EGDAM",
+      "country": "Egypt",
+      "names": ["Damietta", "Dumyat", "Damietta Anchorage", "EG DAM"],
+      "lat": 31.47,
+      "lon": 31.75,
+      "region": "med",
+      "sailing_directions": ["e-NP (AENP) NP 49 MED PILOT VOL 5 : EGYPT"],
+      "navtex": ["N", "M", "P"],
+      "vhf": "DAMIETTA : PORT CONTROL & PILOT CH 14 (CH 16 WATCH)",
+      "sources": ["signed-plans", "damietta-port", "ukho-sd"]
+    },
+    {
+      "locode": "EGALY",
+      "country": "Egypt",
+      "names": ["Alexandria", "El Iskandariya", "EG ALY"],
+      "lat": 31.19,
+      "lon": 29.87,
+      "region": "med",
+      "sailing_directions": ["e-NP (AENP) NP 49 MED PILOT VOL 5 : EGYPT"],
+      "navtex": ["N", "M", "P"],
+      "vhf": "ALEXANDRIA : PORT VHF CH 10 / 11 / 13 / 14 / 67 (CH 16 WATCH)",
+      "sources": ["eg-mts", "ukho-sd"]
+    },
+    {
+      "locode": "EGPSD",
+      "country": "Egypt",
+      "names": ["Port Said", "Borsaid", "EG PSD"],
+      "lat": 31.26,
+      "lon": 32.3,
+      "region": "med",
+      "sailing_directions": ["e-NP (AENP) NP 49 MED PILOT VOL 5 : EGYPT"],
+      "navtex": ["N", "M", "P"],
+      "vhf": "",
+      "sources": ["ukho-sd"]
+    },
+    {
+      "locode": "GRPIR",
+      "country": "Greece",
+      "names": ["Piraeus", "Pireas", "Piraeus Anchorage", "GR PIR"],
+      "lat": 37.94,
+      "lon": 23.63,
+      "region": "med",
+      "sailing_directions": ["e-NP (AENP) NP 48 MED PILOT VOL 4 : AEGEAN & APPROACHES"],
+      "navtex": ["H", "L"],
+      "vhf": "PIRAEUS : VTS CH 13 / 14 / 15",
+      "sources": ["signed-plans", "hcg-vts", "ukho-sd"]
+    }
+  ]
+}
