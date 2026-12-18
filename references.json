@@ -37,6 +37,11 @@
       "what": "Damietta port: port control VHF 16, working channel 14, pilotage compulsory.",
       "url": "https://myseatime.app/ports/egdam",
       "checked": "2026-12-17"
+    },
+    "piraeus-malta-plan": {
+      "what": "The Piraeus - Malta passage plan he accepted on 16 Dec 2026, built from his own Nautical_Publications workbook: the three Sailing Directions volumes, the ALRS set with ADRS1345, the NAVTEX stations H K L O and the Piraeus and Valletta VHF lines.",
+      "url": "",
+      "checked": "2026-12-18"
     }
   },
   "regions": {
@@ -167,15 +172,21 @@
       "sailing_directions": [
         "e-NP (AENP) NP 48 MED PILOT VOL 4 : AEGEAN & APPROACHES"
       ],
-      "navtex": [
-        "H",
-        "L"
-      ],
-      "vhf": "PIRAEUS : VTS CH 13 / 14 / 15",
       "sources": [
         "signed-plans",
         "hcg-vts",
         "ukho-sd"
+      ],
+      "vhf_arrival": "PIRAEUS : VTS CH 13 / 14 / 15",
+      "vhf_departure": "PIRAEUS : VTS CH 13 / 14 / 15 - PILOT CH 12 (CH 16 WATCH)",
+      "navtex_arrival": [
+        "H",
+        "L"
+      ],
+      "navtex_departure": [
+        "H",
+        "K",
+        "L"
       ]
     },
     {
@@ -191,12 +202,19 @@
       "lat": 35.9,
       "lon": 14.52,
       "region": "med",
-      "sailing_directions": [],
-      "navtex": [],
-      "vhf": "",
+      "sailing_directions": [
+        "e-NP (AENP) NP 47 MED PILOT VOL 3 : IONIAN SEA & ADRIATIC",
+        "e-NP (AENP) NP 45 MED PILOT VOL 1 : SICILY, MALTESE ISLANDS & WEST MED"
+      ],
+      "navtex": [
+        "O"
+      ],
+      "vhf": "VALLETTA : VTS CH 12 - PILOT CH 09",
       "sources": [
-        "navtex-iii"
-      ]
+        "navtex-iii",
+        "piraeus-malta-plan"
+      ],
+      "alrs": "ADRS1345 Area 1 / ADRS2 Area 1 / ADRS6 Area 4"
     }
   ]
 }
