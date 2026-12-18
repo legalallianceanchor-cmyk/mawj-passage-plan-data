@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "note": "Reference block of the passage plan (F_07/06_A): Sailing Directions, ALRS, ATT, ALL, NAVTEX and VHF, by port. Only what is written here is filled in. A port or a field that is not here stays empty and the program says so.",
   "sources": {
     "signed-plans": {
@@ -79,50 +79,124 @@
     {
       "locode": "EGDAM",
       "country": "Egypt",
-      "names": ["Damietta", "Dumyat", "Damietta Anchorage", "EG DAM"],
+      "names": [
+        "Damietta",
+        "Dumyat",
+        "Damietta Anchorage",
+        "EG DAM"
+      ],
       "lat": 31.47,
       "lon": 31.75,
       "region": "med",
-      "sailing_directions": ["e-NP (AENP) NP 49 MED PILOT VOL 5 : EGYPT"],
-      "navtex": ["N", "M", "P"],
+      "sailing_directions": [
+        "e-NP (AENP) NP 49 MED PILOT VOL 5 : EGYPT"
+      ],
+      "navtex": [
+        "N",
+        "M",
+        "P"
+      ],
       "vhf": "DAMIETTA : PORT CONTROL & PILOT CH 14 (CH 16 WATCH)",
-      "sources": ["signed-plans", "damietta-port", "ukho-sd"]
+      "sources": [
+        "signed-plans",
+        "damietta-port",
+        "ukho-sd"
+      ]
     },
     {
       "locode": "EGALY",
       "country": "Egypt",
-      "names": ["Alexandria", "El Iskandariya", "EG ALY"],
+      "names": [
+        "Alexandria",
+        "El Iskandariya",
+        "EG ALY"
+      ],
       "lat": 31.19,
       "lon": 29.87,
       "region": "med",
-      "sailing_directions": ["e-NP (AENP) NP 49 MED PILOT VOL 5 : EGYPT"],
-      "navtex": ["N", "M", "P"],
+      "sailing_directions": [
+        "e-NP (AENP) NP 49 MED PILOT VOL 5 : EGYPT"
+      ],
+      "navtex": [
+        "N",
+        "M",
+        "P"
+      ],
       "vhf": "ALEXANDRIA : PORT VHF CH 10 / 11 / 13 / 14 / 67 (CH 16 WATCH)",
-      "sources": ["eg-mts", "ukho-sd"]
+      "sources": [
+        "eg-mts",
+        "ukho-sd"
+      ]
     },
     {
       "locode": "EGPSD",
       "country": "Egypt",
-      "names": ["Port Said", "Borsaid", "EG PSD"],
+      "names": [
+        "Port Said",
+        "Borsaid",
+        "EG PSD"
+      ],
       "lat": 31.26,
       "lon": 32.3,
       "region": "med",
-      "sailing_directions": ["e-NP (AENP) NP 49 MED PILOT VOL 5 : EGYPT"],
-      "navtex": ["N", "M", "P"],
+      "sailing_directions": [
+        "e-NP (AENP) NP 49 MED PILOT VOL 5 : EGYPT"
+      ],
+      "navtex": [
+        "N",
+        "M",
+        "P"
+      ],
       "vhf": "",
-      "sources": ["ukho-sd"]
+      "sources": [
+        "ukho-sd"
+      ]
     },
     {
       "locode": "GRPIR",
       "country": "Greece",
-      "names": ["Piraeus", "Pireas", "Piraeus Anchorage", "GR PIR"],
+      "names": [
+        "Piraeus",
+        "Pireas",
+        "Piraeus Anchorage",
+        "GR PIR"
+      ],
       "lat": 37.94,
       "lon": 23.63,
       "region": "med",
-      "sailing_directions": ["e-NP (AENP) NP 48 MED PILOT VOL 4 : AEGEAN & APPROACHES"],
-      "navtex": ["H", "L"],
+      "sailing_directions": [
+        "e-NP (AENP) NP 48 MED PILOT VOL 4 : AEGEAN & APPROACHES"
+      ],
+      "navtex": [
+        "H",
+        "L"
+      ],
       "vhf": "PIRAEUS : VTS CH 13 / 14 / 15",
-      "sources": ["signed-plans", "hcg-vts", "ukho-sd"]
+      "sources": [
+        "signed-plans",
+        "hcg-vts",
+        "ukho-sd"
+      ]
+    },
+    {
+      "locode": "MTMLA",
+      "country": "Malta",
+      "names": [
+        "Malta",
+        "Grand Harbour",
+        "Valletta",
+        "Marsaxlokk",
+        "MT MLA"
+      ],
+      "lat": 35.9,
+      "lon": 14.52,
+      "region": "med",
+      "sailing_directions": [],
+      "navtex": [],
+      "vhf": "",
+      "sources": [
+        "navtex-iii"
+      ]
     }
   ]
 }
